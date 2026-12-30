@@ -1,0 +1,4 @@
+#!/bin/sh
+# Excluido del hook global E:/Github/git-hooks.
+# Repositorio público de distribución de releases para Personal Trove.
+exit 0
