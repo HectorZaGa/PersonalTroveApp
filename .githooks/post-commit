@@ -1,0 +1,4 @@
+#!/bin/sh
+# Excluido del hook global E:/Github/git-hooks.
+# SemVer, tags vX.Y.Z y releases se gestionan en GitHub Actions (.github/workflows/release.yml).
+exit 0

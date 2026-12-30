@@ -1,0 +1,53 @@
+name: Auto Release Android APK
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: "Tipo de incremento SemVer"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - patch
+          - minor
+          - major
+      exact_version:
+        description: "Versión exacta opcional (ej. 1.0.0)"
+        required: false
+        default: ""
+        type: string
+      runner_target:
+        description: "Runner destino (auto = salud -> ubuntu-latest -> ubuntu-22.04 -> local)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - ubuntu-latest
+          - ubuntu-22.04
+          - local
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: Frankie-Development/workflows/.github/workflows/android-release.yml@main
+    with:
+      app_name: "Personal Trove"
+      apk_prefix: "PersonalTrove"
+      releases_repo: "HectorZaGa/PersonalTroveApp"
+      bump: ${{ github.event.inputs.bump || 'auto' }}
+      exact_version: ${{ github.event.inputs.exact_version || '' }}
+      runner_target: ${{ github.event.inputs.runner_target || 'auto' }}
+    secrets:
+      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      RELEASES_REPO_TOKEN: ${{ secrets.RELEASES_REPO_TOKEN }}

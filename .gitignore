@@ -13,7 +13,11 @@ local.properties
 # Keystores & Secrets
 *.jks
 *.keystore
+*.p12
+*.pfx
+*.pepk
 keystore.properties
+signing/
 .env
 
 # OS
