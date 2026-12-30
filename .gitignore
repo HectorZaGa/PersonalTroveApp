@@ -1,0 +1,21 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Keystores & Secrets
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# OS
+.DS_Store
+Thumbs.db
