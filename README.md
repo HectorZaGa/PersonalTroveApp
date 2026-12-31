@@ -58,7 +58,9 @@
 
 <h1><a id="descarga"></a>Descarga</h1>
 
-[![Descargar APK](https://img.shields.io/github/v/release/HectorZaGa/PersonalTroveApp?style=for-the-badge&label=Descargar%20APK&color=38BDF8&labelColor=0d1117)](https://github.com/HectorZaGa/PersonalTroveApp/releases/latest)
+<a href="https://github.com/HectorZaGa/PersonalTroveApp/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg" alt="Disponible en GitHub" height="56" /></a>
+
+<br/>
 
 Descarga el APK compatible con tu dispositivo (`arm64-v8a` recomendado, o universal) desde la sección [Releases](https://github.com/HectorZaGa/PersonalTroveApp/releases/latest).
 
