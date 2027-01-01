@@ -13,10 +13,11 @@
 [![Release](https://img.shields.io/github/v/release/HectorZaGa/PersonalTroveApp?style=for-the-badge&label=Versi%C3%B3n&color=38BDF8&labelColor=0d1117)](https://github.com/HectorZaGa/PersonalTroveApp/releases/latest)
 [![Descargas](https://img.shields.io/github/downloads/HectorZaGa/PersonalTroveApp/total?style=for-the-badge&label=Descargas&color=0284C7&labelColor=0d1117)](https://github.com/HectorZaGa/PersonalTroveApp/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117)](https://github.com/HectorZaGa/PersonalTroveApp/releases/latest)
+[![Licencia](https://img.shields.io/badge/Licencia-GPL--3.0-blue?style=for-the-badge&labelColor=0d1117)](LICENSE)
 
 <br/>
 
-[**Descarga**](#descarga) · [**Características**](#caracteristicas)
+[**Características**](#caracteristicas) · [**Licencia**](#licencia) · [**Descarga**](#descarga)
 
 <br/>
 
@@ -36,15 +37,23 @@
     <td width="50%" valign="top">
 
 #### Exploración y Búsqueda
-- **Búsqueda flexible** — ignora acentos, unifica separadores y soporta tokens múltiples.
-- **Filtros combinables** — colecciones, alternativas comerciales y etiquetas funcionales.
+- **Búsqueda flexible** — ignora acentos, unifica separadores y soporta tokens múltiples y búsqueda compacta.
+- **Filtros combinables** — selector de colecciones y panel colapsable para filtrar por alternativas comerciales o etiquetas de función.
+
+#### Directorios Dedicados
+- **Colecciones** — vista completa de las categorías con emoji, descripción y contador.
+- **Alternativas Open Source** — índice buscable por software comercial (Photoshop, Notion, Acrobat, Spotify, etc.).
 
     </td>
     <td width="50%" valign="top">
 
-#### Sincronización y Diseño
-- **Sincronización segura** — GitHub API con Fine-Grained PAT cifrado en Android Keystore y caché `ETag`.
-- **Material 3** — modo Oscuro por defecto, Claro, Sistema, Negro Puro OLED y Material You.
+#### Sincronización Segura
+- **GitHub API + PAT cifrado** — soporta repositorios privados con `Authorization: Bearer`, Fine-Grained PAT cifrado con **AES-256-GCM en Android Keystore** y caché condicional `ETag` (`304 Not Modified`).
+- **Auto-sync en segundo plano** — `WorkManager` configurable cada 6h / 12h / 24h con restricción opcional de solo Wi-Fi.
+
+#### Diseño Material 3 y OTA
+- **Base Material Design** — modo Oscuro por defecto, Claro, Sistema, Negro Puro OLED, Material You dinámico y acentos con contraste WCAG.
+- **Actualizaciones OTA vía GitHub Releases** — consulta el ID numérico inmutable (`1518772951`), selecciona el APK exacto según el ABI del dispositivo e instala vía `FileProvider`.
 
     </td>
   </tr>
@@ -62,6 +71,20 @@
 
 <br/>
 
-Descarga el APK compatible con tu dispositivo (`arm64-v8a` recomendado, o universal) desde la sección [Releases](https://github.com/HectorZaGa/PersonalTroveApp/releases/latest).
+Descarga el último APK firmado (`arm64-v8a`, `armeabi-v7a`, `x86_64` o universal) desde la página de [Releases](https://github.com/HectorZaGa/PersonalTroveApp/releases/latest).
+
+Para la instalación manual (*sideload*) o actualizaciones OTA, habilita **"Instalar aplicaciones desconocidas"** en Android cuando el sistema lo solicite.
 
 </div>
+
+---
+
+<div align="center">
+
+<h1><a id="licencia"></a>Licencia</h1>
+
+</div>
+
+Copyright © 2027 **HectorZaGa**.
+
+Este proyecto se distribuye bajo la licencia **GNU General Public License v3.0 (GPL-3.0)**. Consulta el archivo [`LICENSE`](LICENSE) para los términos completos y [`NOTICE`](NOTICE) para las atribuciones de librerías de terceros.
